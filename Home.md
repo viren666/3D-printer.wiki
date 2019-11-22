@@ -1,0 +1,1 @@
+I'm novice in 3D printing.While creating a DIY I'm facing few issues .Pronterface just processing echo busy.I don't need extruder heater not bed.What should I do
